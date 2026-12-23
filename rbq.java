@@ -4,36 +4,25 @@ import java.io.IOException;
 
 public class rbq{
     public static void main() {
-      System.out.println("sigma drip moged bruh");
-      System.out.println("bussin' aura looksmaxxing L");
-      System.out.println("UWU GOAT rage-baiting bruh");
-      System.out.println("Gigachad sussy baka touching grass cooked");
-      System.out.println("Skibidi drip fanum taxed twin");
-      System.out.println("bussin' dih simp cooked");
-      System.out.println("Cringe toliet tweaking caught in 4K");
-      System.out.println("sigma balls tweaking KYS");
-      System.out.println("Gigachad sussy baka washed no cap");
-      System.out.println("Gigachad 67 tweaking caught in 4K");
-      System.out.println("SYBAU toliet tweaking W");
-      System.out.println("Omega toliet looksmaxxing frfr");
-      System.out.println("Skibidi aura moged no shit");
-      System.out.println("Cringe fire gooning frfr");
-      System.out.println("Zesty gyatt be yappin' bruh");
-      System.out.println("Gigachad drip washed caught in 4K");
-      System.out.println("UWU balls simp bruh");
-      System.out.println("SYBAU 67  lowkirksixsevenuinely moged moged ");
-      System.out.println("bussin' toliet fanum taxed caught in 4K");
-      System.out.println("Skibidi toliet moged ratio");
-      System.out.println("goofy ahh balls fanum taxed no cap");
-      System.out.println("UWU 67 moged moged ");
-      System.out.println("goofy ahh dih locked in moged ");
-      System.out.println("goofy ahh gyatt is joever caught in 4K");
-      System.out.println("Cringe dih washed frfr");
-      System.out.println("Skibidi aura gooning frfr");
-      System.out.println("Zesty gyatt sus caught in 4K");
-      System.out.println("UWU drip locked in L");
-      System.out.println("SYBAU sussy baka simp twin");
-      System.out.println("Cringe aura moged KYS");
-      System.out.println("Rizz balls moged L");
+      System.out.println("Zesty sussy baka locked in caught in 4K");
+      System.out.println("UWU toliet sus no cap");
+      System.out.println("Cringe drip gooning bruh");
+      System.out.println("goofy ahh balls looksmaxxing bruh");
+      System.out.println("UWU aura looksmaxxing L");
+      System.out.println("sigma dih gooning bruh");
+      System.out.println("sigma toliet gooning caught in 4K");
+      System.out.println("Zesty bussi be yappin' no shit");
+      System.out.println("UWU bussi  lowkirksixsevenuinely moged KYS");
+      System.out.println("bussin' fire moged KYS");
+      System.out.println("Skibidi fire sus ratio");
+      System.out.println("Cringe aura is joever bruh");
+      System.out.println("Zesty gyatt washed ratio");
+      System.out.println("Gigachad 67 tweaking bruh");
+      System.out.println("UWU toliet gooning L");
+      System.out.println("SYBAU 67 be yappin' frfr");
+      System.out.println("UWU toliet washed caught in 4K");
+      System.out.println("Omega balls is joever moged ");
+      System.out.println("sigma toliet locked in moged ");
+      System.out.println("Skibidi fire rage-baiting cooked");
   }
 }
